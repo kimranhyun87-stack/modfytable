@@ -1,0 +1,26 @@
+
+
+/*표전체스타일*/
+table {
+    border: 1px solid black;
+    width: 60%;
+    border-collapse: collapse;
+}
+
+/*td th*/
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.main-title {
+    background-color: #174e17;
+    color: aliceblue;
+}
+
+img {
+    display: block;
+    margin: 20px auto;
+}
